@@ -110,3 +110,6 @@ $sql = "SELECT kelas FROM siswa WHERE nis='$nis'";
 - **Testing**: Jalankan di XAMPP, akses via localhost/aspirasi.
 
 Dokumentasi ini dapat diperluas dengan diagram ERD atau flowchart proses.
+
+ERD
+https://www.figma.com/board/aThDMOPAdUtBH3eBt4caHS/erd-pak-wahyu?t=dZrIpqhNwauONCl2-6
