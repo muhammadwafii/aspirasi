@@ -1,0 +1,35 @@
+/* Custom styles for Sistem Pengaduan Aspirasi */
+.navbar {
+    background: linear-gradient(45deg, #007bff, #6610f2);
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #007bff, #6610f2);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, #0056b3, #5a0fc8);
+}
+
+.table th {
+    background-color: #f8f9fa;
+}
+
+.badge {
+    font-size: 0.8em;
+}
+
+.alert {
+    border-radius: 10px;
+}
+
+.progress-bar {
+    background: linear-gradient(45deg, #28a745, #20c997);
+}
