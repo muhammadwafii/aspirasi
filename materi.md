@@ -117,4 +117,4 @@ https://www.figma.com/board/aThDMOPAdUtBH3eBt4caHS/erd-pak-wahyu?t=dZrIpqhNwauON
 php versi 8 
 mariadb 10
 phpmyadmin 5
-
+INSERT INTO admin (username, password) VALUES ('admin2', '12345');
