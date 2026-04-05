@@ -113,3 +113,8 @@ Dokumentasi ini dapat diperluas dengan diagram ERD atau flowchart proses.
 
 ERD
 https://www.figma.com/board/aThDMOPAdUtBH3eBt4caHS/erd-pak-wahyu?t=dZrIpqhNwauONCl2-6
+
+php versi 8 
+mariadb 10
+phpmyadmin 5
+
